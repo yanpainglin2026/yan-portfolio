@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YAN Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">YAN</a>
+    <nav>
+      <a href="#home" class="active">HOME</a>
+      <a href="#about">ABOUT ME</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <!-- 🌙 Dark/Light Toggle -->
+    <button id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="top-section" id="home">
+      <div class="top-first-part">
+        <img class="top-img" src="SE1B_2250114_YAN_PAING_LIN様.jpg" alt="Yan Paing Lin">
+      </div>
+      <div class="top-second-part">
+        <h1>Hello! My name is <span class="name">YAN</span></h1>
+        <p class="typing-text">I'm a <span id="typing"></span></p>
+        <p class="word">Welcome to my page</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-in">
+      <img src="SE1B_2250114_YAN_PAING_LIN様.jpg" alt="Yan portrait" class="home1-img">
+      <div class="about-content">
+        <h1>ABOUT ME</h1>
+        <h2 class="ABOUT1">SELF INTRODUCTION</h2>
+        <p class="words_p">
+          私はミャンマー生まれ、マンダレー出身で成長してから現在のITに興味が奥深くなってきました。
+          2019年に新型コロナウイルスが発生し、2020年には国内の状況もあり進学できなくなりました。
+          そのため海外留学を決意し、ITが発展している日本を選びました。
+          2023年10月2日にECC国際外語専門学校に入学し、将来の夢に向かって歩んでいます。
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="fade-in">
+      <h1>Skills</h1>
+      <div class="skills-container">
+        <div class="skill-box"><i class="fa-brands fa-html5"></i> HTML</div>
+        <div class="skill-box"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+        <div class="skill-box"><i class="fa-brands fa-js"></i> JavaScript</div>
+        <!-- <div class="skill-box"><i class="fa-brands fa-python"></i> Python</div>
+        <div class="skill-box"><i class="fa-brands fa-react"></i> React</div> -->
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="fade-in">
+      <h1>Education</h1>
+      <div class="education-timeline">
+        <div class="edu-card">
+          <h2>ECC国際外語専門学校</h2>
+          <p>情報処理コース | 2023年10月〜現在</p>
+        </div>
+        <div class="edu-card">
+          <h2>マンダレー高校</h2>
+          <p>理数科卒業 | 2019年</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="fade-in">
+      <h1>Contact</h1>
+      <p>お気軽にお問い合わせください。</p>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="お名前" required>
+        <input type="email" id="email" placeholder="メールアドレス" required>
+        <textarea id="message" placeholder="メッセージ" required></textarea>
+        <button type="submit">送信</button>
+        <p id="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Yan Paing Lin | Follow me:</p>
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+  </footer>
+
+  <script type="module" src="js/script.js"></script>
+</body>
+</html>

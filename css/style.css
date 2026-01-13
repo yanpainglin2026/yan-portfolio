@@ -1,0 +1,177 @@
+:root {
+  --bg: linear-gradient(135deg, #1e1e2f, #121212);
+  --text: #fff;
+  --accent: #00e0ff;
+  --card: #222;
+}
+body.light {
+  --bg: linear-gradient(135deg, #e3f2fd, #ffffff);
+  --text: #222;
+  --accent: #0078ff;
+  --card: #f1f1f1;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.6s, color 0.6s;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0, 0, 0, 0.4);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+header .logo {
+  font-size: 1.8em;
+  color: var(--accent);
+  text-decoration: none;
+}
+header nav a {
+  margin: 0 15px;
+  color: var(--text);
+  text-decoration: none;
+}
+header nav a:hover,
+header nav a.active {
+  color: var(--accent);
+}
+#theme-toggle {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 1.4em;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+#theme-toggle:hover {
+  transform: rotate(20deg);
+}
+
+/* Global sections */
+section {
+  padding: 100px 10%;
+  text-align: center;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero */
+.top-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 50px;
+  padding-top: 70px;
+}
+.top-img {
+  width: 300px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 20px var(--accent);
+}
+
+/* About */
+.home1-img {
+  width: 250px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.skill-box {
+  background: var(--card);
+  padding: 20px 40px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.skill-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 15px var(--accent);
+}
+
+/* Education */
+.edu-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 15px auto;
+  width: 70%;
+  transition: 0.3s;
+}
+.edu-card:hover {
+  box-shadow: 0 0 15px var(--accent);
+  transform: scale(1.05);
+}
+
+/* Contact */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+input,
+textarea {
+  width: 60%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 1em;
+}
+button {
+  background: var(--accent);
+  color: #000;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  background: #00b8d9;
+}
+
+/* Footer */
+footer {
+  background: var(--card);
+  text-align: center;
+  padding: 20px;
+}
+.social-icons a {
+  color: var(--accent);
+  margin: 0 10px;
+  font-size: 1.5em;
+}
+.social-icons a:hover {
+  color: var(--text);
+}
+
+/* Scroll fade-in */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
